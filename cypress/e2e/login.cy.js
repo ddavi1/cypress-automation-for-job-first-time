@@ -15,7 +15,7 @@ describe("Testing login", () => {
 
     });
 
-   it.only('Testing login error in login and password', () => {
+   /* it.only('Testing login error in login and password', () => {
     // 1. Sempre visite a página ou use um beforeEach
     cy.visit("https://www.saucedemo.com/");
 
@@ -31,7 +31,9 @@ describe("Testing login", () => {
         .and('contain.text', 'Epic sadface: Sorry, this user has been locked out.');
 
         cy.url().should('eq' ,'https://www.saucedemo.com/')
-    });
+    }); 
 
+    shift + alt + a 
+ */
     
 })
